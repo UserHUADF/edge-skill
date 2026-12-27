@@ -1,0 +1,4 @@
+interface:
+  display_name: "黑白机制图与结果图"
+  short_description: "区分可编辑的机制图和可复现的结果图，核验数据来源及黑白印刷效果"
+  default_prompt: "用 $edge-paper-figures 把机制图做成可编辑的黑白 PPT，结果图用原数据绘制，先列明缺少哪些源数据。"

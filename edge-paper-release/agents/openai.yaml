@@ -1,0 +1,4 @@
+interface:
+  display_name: "局部修订与版本交付"
+  short_description: "限定修改位置，检查 Word 差异，核验正文及附录的四个文件并另存打包"
+  default_prompt: "用 $edge-paper-release 把确认过的正文和完整电子附录各自的 Word、PDF 整理为一份新压缩包，保持内容不变。"

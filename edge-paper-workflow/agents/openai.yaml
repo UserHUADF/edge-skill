@@ -1,0 +1,4 @@
+interface:
+  display_name: "复杂网络论文全流程"
+  short_description: "从发现研究方向、顶刊精读到论文改写、理论终审和版本交付，按任务组织流程"
+  default_prompt: "用 $edge-paper-workflow 先判断研究方向是否明确。若还未确定，从至少 30 篇相关顶刊全文中提炼尚待解决的问题，比较可行性和研究价值，先给我选题建议。"

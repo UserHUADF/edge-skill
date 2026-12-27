@@ -1,0 +1,4 @@
+interface:
+  display_name: "理论与算法交叉终审"
+  short_description: "依正文适用条件验证推导、算法和反例，只报告会改变结论的严重问题"
+  default_prompt: "用 $edge-theory-check 只读核对正文和电子附录，复算反例并验证算法各分支，只报能证实的严重缺陷。"

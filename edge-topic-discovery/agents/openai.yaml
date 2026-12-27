@@ -1,0 +1,4 @@
+interface:
+  display_name: "从文献不足中发现研究方向"
+  short_description: "精读顶刊论文，从尚未解决的问题中找研究方向，或单独评议已有构想"
+  default_prompt: "用 $edge-topic-discovery 从复杂网络顶刊论文明确指出的不足出发，核查后续工作，告诉我现在能做什么、什么值得优先做，以及第一步怎么验证。"

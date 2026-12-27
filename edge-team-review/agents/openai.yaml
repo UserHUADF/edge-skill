@@ -1,0 +1,4 @@
+interface:
+  display_name: "多智能体评审与协作改稿"
+  short_description: "分配独立评审、纠偏和改稿任务，按原文证据汇总成一套可执行方案"
+  default_prompt: "用 $edge-team-review 委派多个子智能体独立评审，安排检查者核对主线、证据和数学条件，先给一份综合方案，不改原稿。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "范文研读与章节写法"
+  short_description: "从多篇范文归纳标题和过渡写法，按指定范围调整中文论文各节"
+  default_prompt: "用 $edge-paper-style 对照我给的几篇范文，给三套小标题和一个推荐组合，先不改稿。"

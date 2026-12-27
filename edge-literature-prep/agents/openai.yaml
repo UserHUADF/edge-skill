@@ -1,0 +1,4 @@
+interface:
+  display_name: "写作前的顶刊检索与精读"
+  short_description: "按研究领域、期刊或作者筛选并下载至少三十篇顶刊全文，逐篇精读并跟踪进度"
+  default_prompt: "用 $edge-literature-prep 按我的研究领域和指定期刊或作者检索，下载并精读至少 30 篇相关顶刊论文，给出阅读进度及可用于本稿的证据。"
